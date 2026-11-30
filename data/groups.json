@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/importing Global Freight & Customs",
+    "platform": "Reddit",
+    "category": "Supply Chain",
+    "memberCount": "24,000+ members",
+    "description": "Ocean and air freight forwarding, customs clearance, HTS codes, tariff classifications, and port logistics.",
+    "joinUrl": "https://www.reddit.com/r/importing/",
+    "tags": [
+      "importing",
+      "freight",
+      "customs",
+      "logistics"
+    ],
+    "id": "ecommerce-amazon-fba-hub-reddit-11",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-30"
+  },
+  {
     "title": "r/digitalmarketing Brand Growth",
     "platform": "Reddit",
     "category": "Digital Marketing",
@@ -15,7 +34,7 @@
     "id": "ecommerce-amazon-fba-hub-reddit-10",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-29"
   },
   {
@@ -815,24 +834,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/importing Global Freight & Customs",
-    "platform": "Reddit",
-    "category": "Supply Chain",
-    "memberCount": "24,000+ members",
-    "description": "Ocean and air freight forwarding, customs clearance, HTS codes, tariff classifications, and port logistics.",
-    "joinUrl": "https://www.reddit.com/r/importing/",
-    "tags": [
-      "importing",
-      "freight",
-      "customs",
-      "logistics"
-    ],
-    "id": "ecommerce-amazon-fba-hub-reddit-11",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/Alibaba Supplier Negotiation",
