@@ -1,5 +1,24 @@
 [
   {
+    "title": "E-Commerce Growth Mastermind Discord",
+    "platform": "Discord",
+    "category": "E-Commerce",
+    "memberCount": "62,000+ members",
+    "description": "Multi-platform e-commerce founders sharing revenue metrics, logistics partners, CRO split tests, and advertising setups.",
+    "joinUrl": "https://discord.gg/ecommerce",
+    "tags": [
+      "ecommerce",
+      "discord",
+      "cro",
+      "logistics"
+    ],
+    "id": "ecommerce-amazon-fba-hub-discord-16",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "title": "r/startups Physical Product Founders",
     "platform": "Reddit",
     "category": "Startups",
@@ -15,7 +34,7 @@
     "id": "ecommerce-amazon-fba-hub-reddit-14",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -891,24 +910,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "E-Commerce Growth Mastermind Discord",
-    "platform": "Discord",
-    "category": "E-Commerce",
-    "memberCount": "62,000+ members",
-    "description": "Multi-platform e-commerce founders sharing revenue metrics, logistics partners, CRO split tests, and advertising setups.",
-    "joinUrl": "https://discord.gg/ecommerce",
-    "tags": [
-      "ecommerce",
-      "discord",
-      "cro",
-      "logistics"
-    ],
-    "id": "ecommerce-amazon-fba-hub-discord-16",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "FBA Mastermind Discord Guild",
