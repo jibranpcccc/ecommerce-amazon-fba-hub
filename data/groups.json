@@ -1,5 +1,24 @@
 [
   {
+    "title": "Dropshipping & Ecom Discord Lounge",
+    "platform": "Discord",
+    "category": "Online Retail",
+    "memberCount": "55,000+ members",
+    "description": "Product discovery, landing page tear-downs, creative testing, and inventory supply chain management.",
+    "joinUrl": "https://discord.gg/dropshipping",
+    "tags": [
+      "dropshipping",
+      "discord",
+      "creatives",
+      "ecom"
+    ],
+    "id": "ecommerce-amazon-fba-hub-discord-18",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "title": "FBA Mastermind Discord Guild",
     "platform": "Discord",
     "category": "FBA Elite",
@@ -15,7 +34,7 @@
     "id": "ecommerce-amazon-fba-hub-discord-17",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -929,24 +948,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Dropshipping & Ecom Discord Lounge",
-    "platform": "Discord",
-    "category": "Online Retail",
-    "memberCount": "55,000+ members",
-    "description": "Product discovery, landing page tear-downs, creative testing, and inventory supply chain management.",
-    "joinUrl": "https://discord.gg/dropshipping",
-    "tags": [
-      "dropshipping",
-      "discord",
-      "creatives",
-      "ecom"
-    ],
-    "id": "ecommerce-amazon-fba-hub-discord-18",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Shopify Official Community Discord",
