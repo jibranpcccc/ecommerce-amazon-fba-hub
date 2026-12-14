@@ -1,5 +1,24 @@
 [
   {
+    "title": "Shopify Official Community Discord",
+    "platform": "Discord",
+    "category": "Store Architecture",
+    "memberCount": "78,000+ members",
+    "description": "Official community for building DTC storefronts, Liquid theme development, app integrations, and omnichannel sales.",
+    "joinUrl": "https://discord.gg/shopify",
+    "tags": [
+      "shopify",
+      "discord",
+      "storefront",
+      "dtc"
+    ],
+    "id": "ecommerce-amazon-fba-hub-discord-19",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "title": "Dropshipping & Ecom Discord Lounge",
     "platform": "Discord",
     "category": "Online Retail",
@@ -15,7 +34,7 @@
     "id": "ecommerce-amazon-fba-hub-discord-18",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -948,24 +967,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Shopify Official Community Discord",
-    "platform": "Discord",
-    "category": "Store Architecture",
-    "memberCount": "78,000+ members",
-    "description": "Official community for building DTC storefronts, Liquid theme development, app integrations, and omnichannel sales.",
-    "joinUrl": "https://discord.gg/shopify",
-    "tags": [
-      "shopify",
-      "discord",
-      "storefront",
-      "dtc"
-    ],
-    "id": "ecommerce-amazon-fba-hub-discord-19",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Amazon FBA Sellers Global Telegram",
