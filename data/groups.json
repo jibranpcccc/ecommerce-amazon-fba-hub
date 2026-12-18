@@ -1,5 +1,24 @@
 [
   {
+    "title": "Amazon FBA Sellers Global Telegram",
+    "platform": "Telegram",
+    "category": "FBA Alerts",
+    "memberCount": "64,000+ members",
+    "description": "Curated announcements covering Amazon Seller Central policy updates, fee schedule changes, and prime day strategies.",
+    "joinUrl": "https://t.me/fbasellers",
+    "tags": [
+      "fba",
+      "telegram",
+      "amazon",
+      "sellercentral"
+    ],
+    "id": "ecommerce-amazon-fba-hub-telegram-20",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "title": "Shopify Official Community Discord",
     "platform": "Discord",
     "category": "Store Architecture",
@@ -15,7 +34,7 @@
     "id": "ecommerce-amazon-fba-hub-discord-19",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -967,24 +986,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Amazon FBA Sellers Global Telegram",
-    "platform": "Telegram",
-    "category": "FBA Alerts",
-    "memberCount": "64,000+ members",
-    "description": "Curated announcements covering Amazon Seller Central policy updates, fee schedule changes, and prime day strategies.",
-    "joinUrl": "https://t.me/fbasellers",
-    "tags": [
-      "fba",
-      "telegram",
-      "amazon",
-      "sellercentral"
-    ],
-    "id": "ecommerce-amazon-fba-hub-telegram-20",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Private Label Masters Channel Telegram",
