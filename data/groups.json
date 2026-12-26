@@ -1,5 +1,24 @@
 [
   {
+    "title": "Product Sourcing & Inspection Telegram",
+    "platform": "Telegram",
+    "category": "Sourcing",
+    "memberCount": "38,000+ members",
+    "description": "Direct factory contacts, Canton Fair highlights, pre-shipment inspection checklists, and freight consolidation advice.",
+    "joinUrl": "https://t.me/productsourcing",
+    "tags": [
+      "sourcing",
+      "telegram",
+      "factories",
+      "inspection"
+    ],
+    "id": "ecommerce-amazon-fba-hub-telegram-23",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "title": "E-Commerce Global Network Telegram",
     "platform": "Telegram",
     "category": "E-Commerce News",
@@ -15,7 +34,7 @@
     "id": "ecommerce-amazon-fba-hub-telegram-22",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -1024,24 +1043,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Product Sourcing & Inspection Telegram",
-    "platform": "Telegram",
-    "category": "Sourcing",
-    "memberCount": "38,000+ members",
-    "description": "Direct factory contacts, Canton Fair highlights, pre-shipment inspection checklists, and freight consolidation advice.",
-    "joinUrl": "https://t.me/productsourcing",
-    "tags": [
-      "sourcing",
-      "telegram",
-      "factories",
-      "inspection"
-    ],
-    "id": "ecommerce-amazon-fba-hub-telegram-23",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Amazon PPC & Ads Optimization Telegram",
