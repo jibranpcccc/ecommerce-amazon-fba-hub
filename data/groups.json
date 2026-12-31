@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/Shopify Merchant Community",
+    "platform": "Reddit",
+    "category": "DTC Storefront",
+    "memberCount": "240,000+ members",
+    "description": "Shopify store design, checkout optimization, third-party logistics integration, and multi-currency selling.",
+    "joinUrl": "https://www.reddit.com/r/shopify/",
+    "tags": [
+      "shopify",
+      "dtc",
+      "merchants",
+      "reddit"
+    ],
+    "id": "ecommerce-amazon-fba-hub-reddit-26",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "title": "Ecom World News Telegram Channel",
     "platform": "Telegram",
     "category": "Industry Updates",
@@ -15,7 +34,7 @@
     "id": "ecommerce-amazon-fba-hub-telegram-25",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1081,24 +1100,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/Shopify Merchant Community",
-    "platform": "Reddit",
-    "category": "DTC Storefront",
-    "memberCount": "240,000+ members",
-    "description": "Shopify store design, checkout optimization, third-party logistics integration, and multi-currency selling.",
-    "joinUrl": "https://www.reddit.com/r/shopify/",
-    "tags": [
-      "shopify",
-      "dtc",
-      "merchants",
-      "reddit"
-    ],
-    "id": "ecommerce-amazon-fba-hub-reddit-26",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/SideProject Creator Hub",
