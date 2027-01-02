@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/SideProject Creator Hub",
+    "platform": "Reddit",
+    "category": "Product Launch",
+    "memberCount": "280,000+ members",
+    "description": "Showcasing bootstrap physical and digital product launches, gathering user feedback, and early monetization.",
+    "joinUrl": "https://www.reddit.com/r/SideProject/",
+    "tags": [
+      "sideproject",
+      "products",
+      "makers",
+      "reddit"
+    ],
+    "id": "ecommerce-amazon-fba-hub-reddit-27",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "title": "r/Shopify Merchant Community",
     "platform": "Reddit",
     "category": "DTC Storefront",
@@ -15,7 +34,7 @@
     "id": "ecommerce-amazon-fba-hub-reddit-26",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/SideProject Creator Hub",
-    "platform": "Reddit",
-    "category": "Product Launch",
-    "memberCount": "280,000+ members",
-    "description": "Showcasing bootstrap physical and digital product launches, gathering user feedback, and early monetization.",
-    "joinUrl": "https://www.reddit.com/r/SideProject/",
-    "tags": [
-      "sideproject",
-      "products",
-      "makers",
-      "reddit"
-    ],
-    "id": "ecommerce-amazon-fba-hub-reddit-27",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/business Enterprise Economics",
